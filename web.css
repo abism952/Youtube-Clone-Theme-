@@ -1,0 +1,162 @@
+.header{
+   background-color:white;
+   display: flex;
+}
+.header_top{
+
+    padding:20px 20px;
+    width:20%;
+    box-sizing: border-box;
+    overflow: scroll;
+}
+.bars{
+    font-size: 30px;
+}
+.youtube_icon{
+    margin-left: 20px;
+    font-size: 30px;
+    color:red;
+}
+.youtube_text{
+    font-size:24px;
+
+}
+.super_tag{
+    font-size: 10px;
+}
+.display{
+    display: flex;
+}
+.all_icon{
+    margin-top:30px;
+}
+.text{
+    margin-left: 25px;
+}
+.border{
+    margin-top:30px;
+    border: 1px solid lightgray;
+}
+.all_icon1{
+    margin-top: 30px;
+    display: flex;
+    align-content: center;
+
+}
+.image{
+    border-radius: 50%;
+    height: 30px;
+    width:30px;
+}
+
+.color{
+    color: red;
+}
+.color1{
+    color:gray;
+}
+.header2{
+    margin-top: 20px;
+    box-sizing: border-box;
+
+}
+.search{
+    width: 450px;
+    border: 1px solid black;
+    height: 40px;
+    align-content: center;
+    margin-left: 135px;
+    padding-left: 20px;
+    box-sizing: border-box;
+    margin-top: 10px;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+}
+.search-text-border-none{
+    border: none;
+}
+.search-text-border-none:focus{
+   outline: none;
+}
+.search_icon {
+        border-top-right-radius: 20px;
+        border-bottom-right-radius: 20px;
+        border:1px solid black;
+        margin-top: 10px;
+        height: 40px;
+        width: 60px;
+        align-content: center;
+        padding-left: 10px;
+        box-sizing: border-box;
+        
+        
+}
+body{
+
+    box-sizing: border-box;
+}
+.microphone{
+    padding: 15px 15px;
+    margin-left: 20px;
+    margin-top: 10px;
+    align-content: center;
+    background-color: rgb(237, 236, 236);;
+    border-radius: 50px;
+}
+.recoder{
+    margin-top: 25px;
+    margin-left: 200px;
+}
+.bell{
+    margin-top: 25px;
+    margin-left: 40px;
+}
+.m{
+    margin-top: 20px;
+    margin-left: 40px;
+    background-color: lightgrey;
+    padding: 5px 5px;
+    border-radius: 50px;
+}
+.link{
+    text-decoration:none ;
+    color: black;
+
+}
+.all_icon:hover{
+    background-color: rgb(194, 191, 187);
+    border-radius: 50px;
+    padding: 7px 7px;
+}
+.name_of_items{
+        display: flex;
+        justify-content: space-around;
+        width:100%;
+        margin-top: 15px;
+        overflow-x:scroll;
+        overflow: hidden;
+        background-color: rgb(237, 236, 236);
+        line-height: 40px;
+        border-radius: 5px;
+}
+.items{
+    text-decoration: none;
+    color: black;
+}
+.img{
+    width: 20px;
+    height: 20px;
+    border-radius: 50px;
+    margin-top: 10px;
+}
+.heading{
+
+    margin: 0%;
+}
+.align_video{
+    display:flex;
+    justify-content: space-around;
+}
+
+
+
